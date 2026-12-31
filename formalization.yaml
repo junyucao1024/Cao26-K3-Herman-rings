@@ -1,0 +1,236 @@
+version: "v0.4"
+project:
+  name: "Cao26-K3-Herman-rings"
+  description: >-
+    We construct a real projective K3 surface with an algebraic automorphism
+    of complex topological entropy log(7 + 4√3) and zero real entropy.
+    Its real locus consists of two tori carrying opposite Diophantine
+    rotations. Each torus has an invariant neighbourhood biholomorphic to
+    a product of annuli. These neighbourhoods lie in distinct Fatou components.
+    The construction smooths a singular model in one direction and realizes
+    prescribed rotations by adjusting the phase. The proof also shows that
+    canonical volume is nonergodic and that the support of every measure
+    of maximal entropy avoids the Fatou set.
+  authors: ["Junyu Cao"]
+  responsible_maintainers: ["Junyu Cao"]
+  license: "Apache-2.0"
+repository:
+  role: "substantive-development"
+classification:
+  arxiv: ["math.DS", "math.AG", "math.CV"]
+  msc2020: ["37F80", "14J28", "37F50", "14J50", "37B40"]
+sources:
+  - title: "Dynamics on projective K3 surfaces: Herman rings"
+    authors: ["Junyu Cao"]
+    type: "preprint"
+    id: "arXiv:2609.38013"
+    location: "https://arxiv.org/abs/2609.38013"
+    relationship: "formalizes"
+    note: >-
+      Theorem A, Theorem B and the prescribed rotations of Theorem 4.1,
+      including the construction, component separation and measure corollaries.
+      The alignment follows the paper’s section and result numbers.
+  - title: "Orbit parametrizations for K3 surfaces"
+    authors: ["Manjul Bhargava", "Wei Ho", "Abhinav Kumar"]
+    id: "doi:10.1017/fms.2016.12"
+    relationship: "adapts"
+    note: "The construction uses penteracts and the corresponding determinantal models."
+  - title: "Sur la conjugaison différentiable des difféomorphismes du cercle à des rotations"
+    authors: ["Michael R. Herman"]
+    id: "doi:10.1007/BF02684798"
+    relationship: "background"
+    note: "The proof develops a two-dimensional analytic strip version of the normal form in the annex."
+  - title: "Dynamics of rational surface automorphisms: rotation domains"
+    authors: ["Eric Bedford", "Kyounghee Kim"]
+    id: "doi:10.1353/ajm.2012.0015"
+    relationship: "background"
+    note: "The proof constructs the rotation action and its holomorphic generators on the components used here."
+  - title: "On the entropy of holomorphic maps"
+    authors: ["Mikhael Gromov"]
+    type: "article"
+    id: "doi:10.5169/seals-66687"
+    relationship: "adapts"
+    note: "The volume of orbit graphs gives the upper bound on topological entropy in complex dimension two."
+  - title: "Volume growth and entropy"
+    authors: ["Yosef Yomdin"]
+    type: "article"
+    id: "doi:10.1007/BF02766215"
+    relationship: "background"
+    note: "Holomorphic reparametrization and slicing give the lower bound for this family."
+related_formalizations:
+  - id: "https://github.com/scottnarmstrong/KAM-dev/tree/b6af80d73f92877f6320683c2a85987b5d765b6b"
+    relationship: "adapts"
+    note: "Strip and Fourier estimates, matrix norms and a uniform convergence lemma. See vendor-licenses/KAM-dev/SOURCE.txt."
+  - id: "https://github.com/TauCetiProject/TauCeti/tree/a02847bdf0813dc023556012e50e2688e974750e"
+    relationship: "builds-on"
+    note: >-
+      The pinned Lake dependency supplies analysis, dynamics and measure theory.
+      Two local proofs adapt its finite-block pressure argument as described
+      in vendor-licenses/tauceti/SOURCE.txt.
+status:
+  scope: >-
+    The 19 targets in comparator.json include three supporting topology
+    results and the unconditional existence theorems A, B and 4.1. The
+    family theorem assumes a good parameter. The analytic statements have
+    explicit strip and Diophantine hypotheses. Counts refer to the Solution
+    proof closure and exclude the deliberate holes in Challenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["Classical.choice", "Quot.sound", "propext"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: "Lean 4.37.1, Lake, Mathlib, proof dependency checks and Comparator with Lean's default kernel."
+      prompting_notes: >-
+        Follow the construction and proof order in the manuscript, reuse
+        the available KAM estimates, specialize the background results to
+        this family and verify with the default Lean kernel.
+  spend_usd: "not tracked"
+  notes: >-
+    Junyu Cao wrote the paper and directed the formalization. Codex
+    implemented the Lean proofs, adapted library code and ran local checks.
+fidelity:
+  divergences: >-
+    The K3 criterion uses projective charts, regular additive cocycles on
+    arbitrary Zariski covers and a nowhere vanishing holomorphic two-form.
+    There is no general comparison with derived sheaf cohomology. The
+    Picard bound uses four first Chern classes modulo global potentials.
+    The analytic normal form treats exponent 3 on a common complex strip.
+    The rotation action is constructed on the components used in the proof.
+    The entropy calculation uses volume bounds and slicing. The separate
+    implication for Remark 3.6 assumes dimension 22 and cohomological
+    push-pull identities. The main theorems do not use that implication.
+    Uniqueness holds for the Green product limit. Uniqueness among all
+    maximizing measures and the metric entropy questions of Section 6
+    remain outside the formalization.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    Challenge contains one deliberate placeholder per target. Solution
+    imports the proofs independently. The local checks compare the statements,
+    audit 88 declarations and allow only propext, Classical.choice and
+    Quot.sound. Comparator used Lean's default kernel. No independent human
+    review is claimed.
+alignment:
+  namespace: "K3HermanRings"
+  statements:
+    - source: "Section 3, projective coordinates"
+      lean: "K3HermanRings.Projective.lineHausdorff"
+      module: "Solution"
+      status: "proved"
+      note: "The complex projective line is Hausdorff in the quotient topology."
+    - source: "Section 3, projective coordinates"
+      lean: "K3HermanRings.Projective.lineSecondCountable"
+      module: "Solution"
+      status: "proved"
+      note: "The complex projective line has a countable base of open sets."
+    - source: "Section 3, projective coordinates"
+      lean: "K3HermanRings.Projective.lineCompact"
+      module: "Solution"
+      status: "proved"
+      note: "The complex projective line is compact as the image of the unit sphere."
+    - source: "Proposition 3.1 and Appendix A"
+      lean: "K3HermanRings.Paper.detector"
+      module: "Solution"
+      status: "proved"
+      note: "A nonzero real polynomial detects exactly the good parameters, equivalently the parameters for which all the models are smooth."
+    - source: "Proposition 3.1 and Lemma 3.2"
+      lean: "K3HermanRings.Paper.double_cover"
+      module: "Solution"
+      status: "proved"
+      note: "For every good parameter and relabelling, each base point has a principal neighbourhood with a free rank-two algebra presentation of the projection."
+    - source: "Proposition 3.4"
+      lean: "K3HermanRings.Paper.nonsingular"
+      module: "Solution"
+      status: "proved"
+      note: "For a good parameter the two defining equations have surjective differential in every affine chart at every point of the surface."
+    - source: "Proposition 3.4"
+      lean: "K3HermanRings.Paper.irregularity"
+      module: "Solution"
+      status: "proved"
+      note: "On a good surface every regular additive one-cocycle on any Zariski open cover is a coboundary."
+    - source: "Proposition 3.4"
+      lean: "K3HermanRings.Paper.k3"
+      module: "Solution"
+      status: "proved"
+      note: "Every good parameter gives a smooth compact connected complex surface with zero irregularity and a nowhere vanishing generator of its holomorphic two-forms."
+    - source: "Proposition 3.4"
+      lean: "K3HermanRings.Paper.picard_bound"
+      module: "Solution"
+      status: "proved"
+      note: "On each good surface the four hyperplane classes are independent modulo global potentials, giving a lower bound of four."
+    - source: "Proposition 3.4 and Corollary 1.6"
+      lean: "K3HermanRings.Paper.family"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        For every good parameter the deck involutions compose to a symplectic
+        automorphism of entropy log(7 + 4√3). Its Green product maximizes
+        entropy. The support of every maximizing probability avoids the Fatou set.
+    - source: "Proposition 4.2"
+      lean: "K3HermanRings.Paper.singular_dynamics"
+      module: "Solution"
+      status: "proved"
+      note: "When both phase coordinates are nonzero the central model has a complex singularity and two real tori on which the involutions compose to opposite translations."
+    - source: "Lemma 4.4"
+      lean: "K3HermanRings.Paper.persistence"
+      module: "Solution"
+      status: "proved"
+      note: "For any direction and a central phase with both coordinates nonzero, the two real graphs, their inverses and the return map persist with analytic lifts near scale zero."
+    - source: "Lemma 4.3"
+      lean: "K3HermanRings.Smoothing.good_direction"
+      module: "Solution"
+      status: "proved"
+      note: "Every nonempty open phase set contains a closed disk on which one nonzero direction gives good parameters for all sufficiently small nonzero scales of either sign."
+    - source: "Theorem 2.2"
+      lean: "K3HermanRings.Paper.normal_form"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        For 0 < ρ ≤ 1 and an exponent-3 Diophantine rotation, sufficiently
+        small real periodic analytic perturbations on the strip of width 2ρ
+        admit a corrected conjugacy on the strip of width ρ/2. The counterterm
+        is calibrated on constants and is 2-Lipschitz in the real uniform norm.
+    - source: "Lemma 4.5"
+      lean: "K3HermanRings.Paper.adjust"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        For an exponent-3 Diophantine target and a jointly continuous family
+        analytic on a common strip, calibration at scale zero permits a phase
+        adjustment that removes the counterterm while preserving any given
+        local condition.
+    - source: "Lemma 2.1"
+      lean: "K3HermanRings.Paper.dense_angles"
+      module: "Solution"
+      status: "proved"
+      note: "Every nonempty open subset of the angle plane contains a Diophantine vector of exponent 3 with some positive constant."
+    - source: "Theorem 4.1"
+      lean: "K3HermanRings.Paper.prescribed_rotation"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        One nonzero direction works for every exponent-3 Diophantine angle
+        in an open disk. For each angle, admissible constant and neighbourhood
+        of its phase, one positive annulus width works for all sufficiently
+        small nonzero scales of either sign, with a phase chosen in that neighbourhood.
+    - source: "Theorem B, Proposition 1.2 and Corollaries 1.5 and 1.6"
+      lean: "K3HermanRings.Paper.real_main"
+      module: "Solution"
+      status: "proved"
+      note: >-
+        On one real projective K3 surface the real locus consists of two
+        tori with opposite Diophantine rotations and zero real entropy.
+        Their invariant neighbourhoods lie in distinct Fatou components
+        exchanged by a deck involution. The complex entropy is log(7 + 4√3),
+        canonical volume is nonergodic and every maximizing probability has
+        support disjoint from the Fatou set.
+    - source: "Theorem A"
+      lean: "K3HermanRings.Paper.complex_main"
+      module: "Solution"
+      status: "proved"
+      note: "A projective K3 surface admits an algebraic automorphism of positive entropy. Its Fatou set contains an invariant product of annuli on which the map acts by a rotation without periodic points."
+acknowledgements: "NOTICE and vendor-licenses/README.md credit the libraries, their authors and the Palomar tools."

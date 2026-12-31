@@ -1,0 +1,12 @@
+Source: https://github.com/TauCetiProject/TauCeti
+Commit: a02847bdf0813dc023556012e50e2688e974750e
+Authors: The Tau Ceti contributors
+Title: Tau Ceti
+License: Apache-2.0
+Toolchain: leanprover/lean4:v4.37.0
+Use: Lake supplies the analysis, dynamics and measure theory libraries. Two local files adapt the finite-block argument for the upper bound on pressure.
+Port: K3HermanRings/Maximal/Labels.lean specializes the proof to mixed-degree laws and zero potential. K3HermanRings/Maximal/Limit.lean handles varying diffuse laws and restricted block lengths. Both files carry attribution and modification notices.
+Path: TauCeti/Dynamics/Ergodic/MeasureEntropy/Pressure/Upper.lean
+Upstream SHA-256: 29ca0c2b47724da6466096ff0e3b2d24c7354dbcc1e676d6150dc2e3520117ee
+
+Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.

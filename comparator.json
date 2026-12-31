@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "K3HermanRings.Projective.lineHausdorff",
+    "K3HermanRings.Projective.lineSecondCountable",
+    "K3HermanRings.Projective.lineCompact",
+    "K3HermanRings.Paper.detector",
+    "K3HermanRings.Paper.double_cover",
+    "K3HermanRings.Paper.nonsingular",
+    "K3HermanRings.Paper.irregularity",
+    "K3HermanRings.Paper.k3",
+    "K3HermanRings.Paper.picard_bound",
+    "K3HermanRings.Paper.family",
+    "K3HermanRings.Paper.singular_dynamics",
+    "K3HermanRings.Paper.persistence",
+    "K3HermanRings.Smoothing.good_direction",
+    "K3HermanRings.Paper.normal_form",
+    "K3HermanRings.Paper.adjust",
+    "K3HermanRings.Paper.dense_angles",
+    "K3HermanRings.Paper.prescribed_rotation",
+    "K3HermanRings.Paper.real_main",
+    "K3HermanRings.Paper.complex_main"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

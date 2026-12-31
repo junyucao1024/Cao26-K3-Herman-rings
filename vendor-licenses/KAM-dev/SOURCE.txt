@@ -1,0 +1,25 @@
+Source: https://github.com/scottnarmstrong/KAM-dev
+Commit: b6af80d73f92877f6320683c2a85987b5d765b6b
+Authors: Scott Armstrong and Zohar Komargodski
+Title: KAM-dev
+License: Apache-2.0
+Toolchain: leanprover/lean4:v4.35.0
+Use: analytic strip estimates, Fourier series, exponential decay, matrix norms and uniform convergence in the proof of Herman's normal form.
+Port: vendor/KAM contains 16 unchanged modules, four Lean and Mathlib 4.37.1 ports and one extract. The original file digests are in upstream.json. The paths and original and modified digests are in ../sources.json.
+
+Copyright (c) 2026 Scott Armstrong, Zohar Komargodski. All rights reserved.
+
+The proof imports KAM.Fourier.ExponentialDecay, KAM.Strip.FourierBasic,
+KAM.Strip.FourierSeriesVector, KAM.Strip.Taylor and KAM.Apost.Telescope.
+The first four modules and their local dependencies retain their upstream
+paths under KAM/. The changes in changes.patch are as follows.
+
+KAM/Fourier/ExpSums.lean updates the exponential identity and subtype notation.
+KAM/Matrix/Norms.lean updates the name of the norm coercion lemma.
+KAM/Strip/FourierBasic.lean qualifies the Fourier definitions with AddCircle.
+KAM/Strip/Taylor.lean imports the power derivative lemmas explicitly.
+
+KAM/Apost/Telescope.lean retains the author notice and lines 53–69 of
+KAM/Apost/Limit.lean, including the proof of tendstoUniformlyOn_telescope.
+Its imports omit the Hamiltonian theory. K3HermanRings/Herman/Iteration.lean
+uses the lemma to pass to the limit on a common strip.

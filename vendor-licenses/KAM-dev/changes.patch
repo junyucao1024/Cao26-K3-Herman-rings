@@ -1,0 +1,101 @@
+--- a/KAM/Fourier/ExpSums.lean
++++ b/KAM/Fourier/ExpSums.lean
+@@ -2,6 +2,7 @@
+ Copyright (c) 2026 Scott Armstrong, Zohar Komargodski. All rights reserved.
+ Released under Apache 2.0 license as described in the file LICENSE.
+ Authors: Scott Armstrong, Zohar Komargodski
++Modified for Lean v4.37.1. See vendor-licenses/KAM-dev/changes.patch.
+ -/
+ module
+ 
+@@ -44,7 +45,7 @@
+   have hu : 1 < Real.exp (x / 2) := Real.one_lt_exp_iff.mpr (by linarith)
+   have hu0 : 0 < Real.exp (x / 2) := by linarith
+   have he : Real.exp (-x) = (Real.exp (x / 2))⁻¹ ^ 2 := by
+-    rw [inv_pow, ← Real.exp_nat_mul, ← Real.exp_neg]
++    rw [inv_pow, ← Real.exp_natCast_mul, ← Real.exp_neg]
+     congr 1; push_cast; ring
+   have h1 : (Real.exp (x / 2))⁻¹ ^ 2 < 1 := by
+     have : (Real.exp (x / 2))⁻¹ < 1 := inv_lt_one_of_one_lt₀ hu
+@@ -67,7 +68,7 @@
+   have hr1 : r < 1 := by rw [hr]; exact Real.exp_lt_one_iff.mpr (by linarith)
+   have key : ∀ m : ℤ, Real.exp (-x * |(m : ℝ)|) = r ^ m.natAbs := by
+     intro m
+-    rw [hr, ← Real.exp_nat_mul, Nat.cast_natAbs, Int.cast_abs]
++    rw [hr, ← Real.exp_natCast_mul, Nat.cast_natAbs, Int.cast_abs]
+     congr 1
+     ring
+   simp_rw [key]
+@@ -201,10 +202,10 @@
+     fun y hy => (hasSum_exp_neg_modeSize n hy).summable
+   have hx2 : 0 < x / 2 := by positivity
+   have hsub1 : Summable fun k : {k : Fin n → ℤ // k ≠ 0} => Real.exp (-x * modeSize k.1) :=
+-    (hs x hx).subtype {k | k ≠ 0}
++    (hs x hx).subtype (fun k => k ≠ 0)
+   have hsub2 : Summable fun k : {k : Fin n → ℤ // k ≠ 0} =>
+       Real.exp (-(x / 2)) * Real.exp (-(x / 2) * modeSize k.1) :=
+-    ((hs (x / 2) hx2).subtype {k | k ≠ 0}).mul_left _
++    ((hs (x / 2) hx2).subtype (fun k => k ≠ 0)).mul_left _
+   have hpt : ∀ k : {k : Fin n → ℤ // k ≠ 0}, Real.exp (-x * modeSize k.1) ≤
+       Real.exp (-(x / 2)) * Real.exp (-(x / 2) * modeSize k.1) := by
+     intro k
+--- a/KAM/Matrix/Norms.lean
++++ b/KAM/Matrix/Norms.lean
+@@ -2,6 +2,7 @@
+ Copyright (c) 2026 Scott Armstrong, Zohar Komargodski. All rights reserved.
+ Released under Apache 2.0 license as described in the file LICENSE.
+ Authors: Scott Armstrong, Zohar Komargodski
++Modified for Lean v4.37.1. See vendor-licenses/KAM-dev/changes.patch.
+ -/
+ module
+ 
+@@ -54,7 +55,7 @@
+   lift B to ℝ≥0 using hB
+   rw [Matrix.linfty_opNorm_def, NNReal.coe_le_coe, Finset.sup_le_iff]
+   refine forall_congr' fun i => ?_
+-  simp only [Finset.mem_univ, true_implies, ← NNReal.coe_le_coe, NNReal.coe_sum, coe_nnnorm]
++  simp only [Finset.mem_univ, true_implies, ← NNReal.coe_le_coe, NNReal.coe_sum, coe_nnNorm]
+ 
+ /-- Every absolute row sum is at most the matrix norm. -/
+ theorem rowSum_le_norm (M : Matrix m n ℂ) (i : m) : ∑ j, ‖M i j‖ ≤ ‖M‖ :=
+--- a/KAM/Strip/FourierBasic.lean
++++ b/KAM/Strip/FourierBasic.lean
+@@ -2,6 +2,7 @@
+ Copyright (c) 2026 Scott Armstrong, Zohar Komargodski. All rights reserved.
+ Released under Apache 2.0 license as described in the file LICENSE.
+ Authors: Scott Armstrong, Zohar Komargodski
++Modified for Lean v4.37.1. See vendor-licenses/KAM-dev/changes.patch.
+ -/
+ module
+ 
+@@ -127,12 +128,12 @@
+ 
+ theorem mFourier_torusProj (k : Fin n → ℤ) (x : Fin n → ℝ) :
+     UnitAddTorus.mFourier k (torusProj x) = character k (fun j => (x j : ℂ)) := by
+-  have h : ∀ j, fourier (k j) ((x j : ℝ) : UnitAddCircle) =
++  have h : ∀ j, AddCircle.fourier (k j) ((x j : ℝ) : UnitAddCircle) =
+       Complex.exp (2 * Real.pi * Complex.I * (k j : ℂ) * (x j : ℂ)) := by
+     intro j
+-    rw [fourier_coe_apply]
++    rw [AddCircle.fourier_coe_apply]
+     simp
+-  show ∏ j, fourier (k j) ((x j : ℝ) : UnitAddCircle) = _
++  show ∏ j, AddCircle.fourier (k j) ((x j : ℝ) : UnitAddCircle) = _
+   simp only [h, ← Complex.exp_sum, character]
+   congr 1
+   rw [Finset.mul_sum]
+--- a/KAM/Strip/Taylor.lean
++++ b/KAM/Strip/Taylor.lean
+@@ -2,10 +2,12 @@
+ Copyright (c) 2026 Scott Armstrong, Zohar Komargodski. All rights reserved.
+ Released under Apache 2.0 license as described in the file LICENSE.
+ Authors: Scott Armstrong, Zohar Komargodski
++Modified for Lean v4.37.1. See vendor-licenses/KAM-dev/changes.patch.
+ -/
+ module
+ 
+ public import Mathlib.Analysis.Calculus.MeanValue
++import Mathlib.Analysis.Calculus.Deriv.Pow
+ public import Mathlib.Analysis.Complex.Basic
+ public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+ public import Mathlib.Topology.Bases

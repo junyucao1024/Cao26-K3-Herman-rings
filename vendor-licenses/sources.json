@@ -1,0 +1,128 @@
+{
+  "roots": {
+    "KAM-dev": "https://github.com/scottnarmstrong/KAM-dev/blob/b6af80d73f92877f6320683c2a85987b5d765b6b/"
+  },
+  "files": {
+    "KAM/Apost/Telescope.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Apost/Limit.lean",
+      "sha256": "025a5dfa4c2559db813c1a05e04aa9d62374ab7ef8f8f5bff1d7c56f489cd65b",
+      "modified_sha256": "e54ace9dc3a03a21911baf9d0cdbc213ac1534b470fd57fa1fba3f3bc8a030a2"
+    },
+    "KAM/Fourier/Derivative.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Fourier/Derivative.lean",
+      "sha256": "91db95d6fefd4b0b8eccb60ee569b3b3447bf56cea8f3c450b28e38d9f287245"
+    },
+    "KAM/Fourier/ExpSums.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Fourier/ExpSums.lean",
+      "sha256": "670a2fbd87ede11c231a453bbf92a999bac4fb57b468dfbbdd5f975fe87bd07e",
+      "modified_sha256": "c3f9af5ac11f2474da5531f2da948657b9979ed9f8de9eacafdfe910baa79d5b"
+    },
+    "KAM/Fourier/ExponentialDecay.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Fourier/ExponentialDecay.lean",
+      "sha256": "deee528ab721fa782f1f1d3b9bdcb038607492a8984ce75728e2f2e3298560e2"
+    },
+    "KAM/Frozen/Defs/ComplexStrip.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Frozen/Defs/ComplexStrip.lean",
+      "sha256": "e09d35d4c4c71ad6dad5dfb1995c842840f1c35bffbd3494bb6ff62f78c3da99"
+    },
+    "KAM/Frozen/Defs/IsPrimaryOnStrip.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Frozen/Defs/IsPrimaryOnStrip.lean",
+      "sha256": "24f6d108dceb1596bb50f1037229c7c76e217a724bdd1e32ff6d4832a4256ec6"
+    },
+    "KAM/Frozen/Defs/IsRealOnReals.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Frozen/Defs/IsRealOnReals.lean",
+      "sha256": "e0ebadd672b8483c426b4af5b934850c0dfd2a683013d82fca3a5ece965c035c"
+    },
+    "KAM/Frozen/Defs/OmegaZero.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Frozen/Defs/OmegaZero.lean",
+      "sha256": "bdcb1908159f564c665ee352347f7e50f00e232233b8a040909f1179f1eec23a"
+    },
+    "KAM/Matrix/Norms.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Matrix/Norms.lean",
+      "sha256": "da4a42ca1020275c7af4f7b327d2abe549785f26b07e89e88301ef6ca557194f",
+      "modified_sha256": "dd3e33d34626ba509be86255f0abf8511c3bd4a10667c09864aa92d281c10702"
+    },
+    "KAM/Strip/Averages.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/Averages.lean",
+      "sha256": "b84799f9dd845be59e48e291e2eb168fd496c56ff2a53ae2f74f8a6fb22665fc"
+    },
+    "KAM/Strip/Bridges.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/Bridges.lean",
+      "sha256": "c3f98d338bb1906bb59d57edad3c0f4bf349587c56a570b54a7f9eb4359cc6d8"
+    },
+    "KAM/Strip/Cauchy.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/Cauchy.lean",
+      "sha256": "155b5957e51f3c3112fa6c86285755b5c13a41de8aec27e950c58643152c2799"
+    },
+    "KAM/Strip/Fourier.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/Fourier.lean",
+      "sha256": "bd21cb5856c003909b8ea3e83ad10bdd9f4e8d2b06b7749f1bdf3066fee952b5"
+    },
+    "KAM/Strip/FourierBasic.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/FourierBasic.lean",
+      "sha256": "81dc75c6e749edb1615aad90cd9667ed08df1159c8f09958faac825766f171a3",
+      "modified_sha256": "1085b4ec364236da42e635a8d45373e2a24803ede273820aa97b8a4536ad8c20"
+    },
+    "KAM/Strip/FourierSeries.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/FourierSeries.lean",
+      "sha256": "ddc6fbeb1b30a4de117c4b3641f010bf1c9d27ac2b68f65f9de161e4076c9c93"
+    },
+    "KAM/Strip/FourierSeriesVector.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/FourierSeriesVector.lean",
+      "sha256": "2e8e78de534f30654a5381f6d39b2dd26e249bbcebcd58531f03d1bcf8afdc4c"
+    },
+    "KAM/Strip/HigherCauchy.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/HigherCauchy.lean",
+      "sha256": "6ecadb84d9a3fd9c6e4c8e27148060a775a958d0016bf7437db6c319886238ab"
+    },
+    "KAM/Strip/Limits.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/Limits.lean",
+      "sha256": "ad2a7bf9aa6b60db2c0971d3d87d90b8ad4b2c96d363b190a0e37e77eac352e6"
+    },
+    "KAM/Strip/Periodic.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/Periodic.lean",
+      "sha256": "7f07559e42f8784a6d4c3fa6ae3dec05a42af52f8b06be0bd1f7013f81d5231c"
+    },
+    "KAM/Strip/Regularity.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/Regularity.lean",
+      "sha256": "6d061064284c317b16d46ccb10af77ef166b089c90d21c1c7b7bd008b3325778"
+    },
+    "KAM/Strip/Taylor.lean": {
+      "source": "KAM-dev",
+      "path": "KAM/Strip/Taylor.lean",
+      "sha256": "1cc2e3fa6d67ecb9e26978fc7b0c0d0ea037f80f5b88219081cb435e37ba8e47",
+      "modified_sha256": "b14ae80902e68e4daa88fea103a9c58891a13f04db57e92bdb3f5936f2815724"
+    }
+  },
+  "notices": {
+    "KAM-dev/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "KAM-dev/SOURCE.txt": "b0ed5d918454682ee9cdf6aad85c9c8fccc9b37c1257a06ad0f568be881c0e65",
+    "KAM-dev/changes.patch": "e3fc25943322b07b48a9e012a4f77918a6365540e75f157a7e4c30a579c30675",
+    "KAM-dev/upstream.json": "384efe3c08ecc73fa6736b58ca61c1315261c301bed1ece4727daf82b7914c06",
+    "lake/SOURCE.txt": "802ef66eb07e6d10944c99e66eedf3bc0dafc9a1a17fbfe99f54fea2f1fcf9fc",
+    "palomar-template/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "palomar-template/SOURCE.txt": "3ea8b9c523e71df4098f249298b3cb7dc5f9fd136c57ed674942f01f711421d2",
+    "tauceti/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "tauceti/SOURCE.txt": "4d63f0229962e08e71e2d403264973423386e68ab7738c9850c3d1694997f68c"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "KAM/Apost/Limit.lean": "025a5dfa4c2559db813c1a05e04aa9d62374ab7ef8f8f5bff1d7c56f489cd65b",
+  "KAM/Fourier/Derivative.lean": "91db95d6fefd4b0b8eccb60ee569b3b3447bf56cea8f3c450b28e38d9f287245",
+  "KAM/Fourier/ExpSums.lean": "670a2fbd87ede11c231a453bbf92a999bac4fb57b468dfbbdd5f975fe87bd07e",
+  "KAM/Fourier/ExponentialDecay.lean": "deee528ab721fa782f1f1d3b9bdcb038607492a8984ce75728e2f2e3298560e2",
+  "KAM/Frozen/Defs/ComplexStrip.lean": "e09d35d4c4c71ad6dad5dfb1995c842840f1c35bffbd3494bb6ff62f78c3da99",
+  "KAM/Frozen/Defs/IsPrimaryOnStrip.lean": "24f6d108dceb1596bb50f1037229c7c76e217a724bdd1e32ff6d4832a4256ec6",
+  "KAM/Frozen/Defs/IsRealOnReals.lean": "e0ebadd672b8483c426b4af5b934850c0dfd2a683013d82fca3a5ece965c035c",
+  "KAM/Frozen/Defs/OmegaZero.lean": "bdcb1908159f564c665ee352347f7e50f00e232233b8a040909f1179f1eec23a",
+  "KAM/Matrix/Norms.lean": "da4a42ca1020275c7af4f7b327d2abe549785f26b07e89e88301ef6ca557194f",
+  "KAM/Strip/Averages.lean": "b84799f9dd845be59e48e291e2eb168fd496c56ff2a53ae2f74f8a6fb22665fc",
+  "KAM/Strip/Bridges.lean": "c3f98d338bb1906bb59d57edad3c0f4bf349587c56a570b54a7f9eb4359cc6d8",
+  "KAM/Strip/Cauchy.lean": "155b5957e51f3c3112fa6c86285755b5c13a41de8aec27e950c58643152c2799",
+  "KAM/Strip/Fourier.lean": "bd21cb5856c003909b8ea3e83ad10bdd9f4e8d2b06b7749f1bdf3066fee952b5",
+  "KAM/Strip/FourierBasic.lean": "81dc75c6e749edb1615aad90cd9667ed08df1159c8f09958faac825766f171a3",
+  "KAM/Strip/FourierSeries.lean": "ddc6fbeb1b30a4de117c4b3641f010bf1c9d27ac2b68f65f9de161e4076c9c93",
+  "KAM/Strip/FourierSeriesVector.lean": "2e8e78de534f30654a5381f6d39b2dd26e249bbcebcd58531f03d1bcf8afdc4c",
+  "KAM/Strip/HigherCauchy.lean": "6ecadb84d9a3fd9c6e4c8e27148060a775a958d0016bf7437db6c319886238ab",
+  "KAM/Strip/Limits.lean": "ad2a7bf9aa6b60db2c0971d3d87d90b8ad4b2c96d363b190a0e37e77eac352e6",
+  "KAM/Strip/Periodic.lean": "7f07559e42f8784a6d4c3fa6ae3dec05a42af52f8b06be0bd1f7013f81d5231c",
+  "KAM/Strip/Regularity.lean": "6d061064284c317b16d46ccb10af77ef166b089c90d21c1c7b7bd008b3325778",
+  "KAM/Strip/Taylor.lean": "1cc2e3fa6d67ecb9e26978fc7b0c0d0ea037f80f5b88219081cb435e37ba8e47"
+}

@@ -1,0 +1,572 @@
+{
+  "toolchain": "leanprover/lean4:v4.37.1",
+  "packages": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "TauCeti": "a02847bdf0813dc023556012e50e2688e974750e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "sources_sha256": "c9276993e44cf4ad328243e202bd0e20fa5d85b25160531f6f0c48425666f5ba",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "comparator_targets": [
+    "K3HermanRings.Projective.lineHausdorff",
+    "K3HermanRings.Projective.lineSecondCountable",
+    "K3HermanRings.Projective.lineCompact",
+    "K3HermanRings.Paper.detector",
+    "K3HermanRings.Paper.double_cover",
+    "K3HermanRings.Paper.nonsingular",
+    "K3HermanRings.Paper.irregularity",
+    "K3HermanRings.Paper.k3",
+    "K3HermanRings.Paper.picard_bound",
+    "K3HermanRings.Paper.family",
+    "K3HermanRings.Paper.singular_dynamics",
+    "K3HermanRings.Paper.persistence",
+    "K3HermanRings.Smoothing.good_direction",
+    "K3HermanRings.Paper.normal_form",
+    "K3HermanRings.Paper.adjust",
+    "K3HermanRings.Paper.dense_angles",
+    "K3HermanRings.Paper.prescribed_rotation",
+    "K3HermanRings.Paper.real_main",
+    "K3HermanRings.Paper.complex_main"
+  ],
+  "theorems": {
+    "K3HermanRings.Projective.lineHausdorff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Projective.lineSecondCountable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Projective.lineCompact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.detector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.double_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.nonsingular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.irregularity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.k3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.picard_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.singular_dynamics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.persistence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Smoothing.good_direction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.normal_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.adjust": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.dense_angles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.prescribed_rotation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.real_main": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Paper.complex_main": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Elimination.exact_detector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Triple.good_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Triple.homeo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Segre.image": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Segre.closed_embedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Cover.OpenData.evaluates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Cover.OpenData.solutions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Cover.trace_properties": [
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Cover.trace_base_change": [
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Cover.quadratic_base_change": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Cover.Coordinate.exchange_eq_trace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Cover.Coordinate.ramification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Deck.T_regular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Geometry.PairFrame.smooth_branch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Algebraic.adjunction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Residue.TwoForm.signs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Picard.Line.Iso.class_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Picard.rank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Picard.independent_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Picard.column": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Lattice.degree_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.spectral_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.complex_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Orbit.entropy_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Slicing.entropy_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Reparam.Block.energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Graph.prescribed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Herman.cohomology": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Herman.Input.solve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Herman.Iteration.limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Herman.Approx.next": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Herman.counter_lipschitz": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.zero_persistence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Graph.Selected.j₀_chart": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Smoothing.deck_return": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Smoothing.perturb": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Realization.all_components": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Realization.real_action_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Realization.distinct_components": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Rotation.torus_closure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Rotation.recurrent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Rotation.Action.field_analytic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Rotation.Limit.volume": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Realization.swap_components": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Realization.coupled_reverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Volume.independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Volume.prob_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Realization.canonical_volume": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Green.Test.weak": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Green.Test.vanishes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Green.uniform_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Wedge.joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Wedge.exists_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Wedge.Product.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Wedge.Product.away": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Maximal.exists_maximizer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.maximizing_disjoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Realization.support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Triple.inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Cover.trace_flip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Smoothing.regular_near": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Geometry.connected": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Rotation.distinct": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Green.Test.positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Green.decomposition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Wedge.Product.maximal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Rotation.Limit.unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.Lattice.full_charpoly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "K3HermanRings.deck_fatou_eq_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "dependency_counts": {
+    "K3HermanRings.Projective.lineHausdorff": 14151,
+    "K3HermanRings.Projective.lineSecondCountable": 16150,
+    "K3HermanRings.Projective.lineCompact": 16209,
+    "K3HermanRings.Paper.detector": 55018,
+    "K3HermanRings.Paper.double_cover": 50618,
+    "K3HermanRings.Paper.nonsingular": 19463,
+    "K3HermanRings.Paper.irregularity": 56061,
+    "K3HermanRings.Paper.k3": 57523,
+    "K3HermanRings.Paper.picard_bound": 61300,
+    "K3HermanRings.Paper.family": 71555,
+    "K3HermanRings.Paper.singular_dynamics": 31013,
+    "K3HermanRings.Paper.persistence": 50866,
+    "K3HermanRings.Smoothing.good_direction": 55014,
+    "K3HermanRings.Paper.normal_form": 53466,
+    "K3HermanRings.Paper.adjust": 63596,
+    "K3HermanRings.Paper.dense_angles": 39765,
+    "K3HermanRings.Paper.prescribed_rotation": 86499,
+    "K3HermanRings.Paper.real_main": 86687,
+    "K3HermanRings.Paper.complex_main": 81020,
+    "K3HermanRings.Elimination.exact_detector": 54793,
+    "K3HermanRings.Triple.good_iff": 19554,
+    "K3HermanRings.Triple.homeo": 17608,
+    "K3HermanRings.Segre.image": 13137,
+    "K3HermanRings.Segre.closed_embedding": 17516,
+    "K3HermanRings.Cover.OpenData.evaluates": 9227,
+    "K3HermanRings.Cover.OpenData.solutions": 9382,
+    "K3HermanRings.Cover.trace_properties": 1304,
+    "K3HermanRings.Cover.trace_base_change": 871,
+    "K3HermanRings.Cover.quadratic_base_change": 6800,
+    "K3HermanRings.Cover.Coordinate.exchange_eq_trace": 12977,
+    "K3HermanRings.Cover.Coordinate.ramification": 7640,
+    "K3HermanRings.Deck.T_regular": 19843,
+    "K3HermanRings.Geometry.PairFrame.smooth_branch": 49255,
+    "K3HermanRings.Algebraic.adjunction": 50211,
+    "K3HermanRings.Residue.TwoForm.signs": 54210,
+    "K3HermanRings.Picard.Line.Iso.class_eq": 55844,
+    "K3HermanRings.Picard.rank": 61555,
+    "K3HermanRings.Picard.independent_integral": 61560,
+    "K3HermanRings.Picard.column": 52388,
+    "K3HermanRings.Lattice.degree_formula": 61334,
+    "K3HermanRings.spectral_entropy": 62913,
+    "K3HermanRings.complex_entropy": 62763,
+    "K3HermanRings.Orbit.entropy_upper": 61971,
+    "K3HermanRings.Slicing.entropy_lower": 62525,
+    "K3HermanRings.Reparam.Block.energy": 54958,
+    "K3HermanRings.Graph.prescribed": 65048,
+    "K3HermanRings.Herman.cohomology": 52462,
+    "K3HermanRings.Herman.Input.solve": 53378,
+    "K3HermanRings.Herman.Iteration.limit": 23125,
+    "K3HermanRings.Herman.Approx.next": 53341,
+    "K3HermanRings.Herman.counter_lipschitz": 53448,
+    "K3HermanRings.zero_persistence": 41789,
+    "K3HermanRings.Graph.Selected.j₀_chart": 50040,
+    "K3HermanRings.Smoothing.deck_return": 22136,
+    "K3HermanRings.Smoothing.perturb": 18443,
+    "K3HermanRings.Realization.all_components": 48740,
+    "K3HermanRings.Realization.real_action_entropy": 49544,
+    "K3HermanRings.Realization.distinct_components": 55615,
+    "K3HermanRings.Rotation.torus_closure": 32572,
+    "K3HermanRings.Rotation.recurrent": 30838,
+    "K3HermanRings.Rotation.Action.field_analytic": 51284,
+    "K3HermanRings.Rotation.Limit.volume": 51753,
+    "K3HermanRings.Realization.swap_components": 25224,
+    "K3HermanRings.Realization.coupled_reverse": 48639,
+    "K3HermanRings.Volume.independent": 56482,
+    "K3HermanRings.Volume.prob_invariant": 56761,
+    "K3HermanRings.Realization.canonical_volume": 57004,
+    "K3HermanRings.Green.Test.weak": 56180,
+    "K3HermanRings.Green.Test.vanishes": 56812,
+    "K3HermanRings.Green.uniform_zero": 55298,
+    "K3HermanRings.Wedge.joint": 62004,
+    "K3HermanRings.Wedge.exists_product": 65188,
+    "K3HermanRings.Wedge.Product.unique": 57059,
+    "K3HermanRings.Wedge.Product.away": 61661,
+    "K3HermanRings.Maximal.exists_maximizer": 64398,
+    "K3HermanRings.maximizing_disjoint": 67121,
+    "K3HermanRings.Realization.support": 67338,
+    "K3HermanRings.Triple.inverse": 17620,
+    "K3HermanRings.Cover.trace_flip": 3914,
+    "K3HermanRings.Smoothing.regular_near": 29181,
+    "K3HermanRings.Geometry.connected": 50218,
+    "K3HermanRings.Rotation.distinct": 53144,
+    "K3HermanRings.Green.Test.positive": 56480,
+    "K3HermanRings.Green.decomposition": 54378,
+    "K3HermanRings.Wedge.Product.maximal": 65190,
+    "K3HermanRings.Rotation.Limit.unique": 51352,
+    "K3HermanRings.Lattice.full_charpoly": 61435,
+    "K3HermanRings.deck_fatou_eq_forward": 56911
+  }
+}

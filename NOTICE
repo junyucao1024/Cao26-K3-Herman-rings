@@ -1,0 +1,38 @@
+K3HermanRings
+
+Copyright (c) 2026 Junyu Cao
+
+The Apache License, Version 2.0 (LICENSE) covers the original contributions
+to this repository. Junyu Cao's paper, Dynamics on projective K3 surfaces:
+Herman rings, is distributed separately at https://arxiv.org/abs/2609.38013.
+Third-party materials retain their own copyrights and licence terms.
+
+The inventory in vendor-licenses/sources.json identifies the original and
+modified Lean files. See vendor-licenses/README.md for upstream versions,
+licences and modification notices.
+
+KAM-dev
+Copyright (c) 2026 Scott Armstrong, Zohar Komargodski. All rights reserved.
+https://github.com/scottnarmstrong/KAM-dev/tree/b6af80d73f92877f6320683c2a85987b5d765b6b
+Apache License, Version 2.0 (vendor-licenses/KAM-dev/LICENSE)
+
+The proof of the analytic normal form uses strip and Fourier estimates,
+matrix norms and a uniform convergence lemma. The files in vendor/KAM
+include four ports to Lean 4.37.1 and an extract from KAM/Apost/Limit.lean.
+
+Tau Ceti
+Copyright (c) 2026 The Tau Ceti contributors. All rights reserved.
+https://github.com/TauCetiProject/TauCeti/tree/a02847bdf0813dc023556012e50e2688e974750e
+Apache License, Version 2.0 (vendor-licenses/tauceti/LICENSE)
+
+K3HermanRings/Maximal/Labels.lean and K3HermanRings/Maximal/Limit.lean adapt the
+finite-block entropy argument in MeasureEntropy/Pressure/Upper.lean.
+Lake fetches the rest of the library at the pinned revision.
+
+PalomarTemplate
+https://github.com/PalomarRegistry/PalomarTemplate/tree/40509cb5b9a2721d6b662ad4f44dcb59e1b7d3b6
+Apache License, Version 2.0 (vendor-licenses/palomar-template/LICENSE)
+
+The source scanner and metadata validator adapt PalomarTemplate.
+They also check the size of Challenge.lean and the correspondence
+between formalization.yaml and comparator.json.
